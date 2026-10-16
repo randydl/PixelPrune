@@ -11,7 +11,7 @@ with open(image_path, "rb") as f:
     image_url = f"data:image/jpeg;base64,{base64.b64encode(f.read()).decode()}"
 
 client = OpenAI(
-    base_url="http://localhost:18000/v1",
+    base_url="http://localhost:8111/v1",
     api_key="EMPTY",
 )
 resp = client.chat.completions.create(

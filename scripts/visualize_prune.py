@@ -48,7 +48,7 @@ TEMPORAL_PATCH_SIZE = 2
 BLOCK_SIZE = SPATIAL_MERGE_SIZE * SPATIAL_MERGE_SIZE  # 4
 MERGE_PIXEL = PATCH_SIZE * SPATIAL_MERGE_SIZE          # 32 px per merged token
 
-DEFAULT_PROC_PATH = "/nas_train/app.e0016372/models/Qwen/Qwen3.5-0.8B"
+DEFAULT_PROC_PATH = "/home/app.e0016372/wkspace/models/Qwen/Qwen3.8-27B-FP8"
 DEFAULT_IMAGE = "assets/doc.jpg"
 
 
