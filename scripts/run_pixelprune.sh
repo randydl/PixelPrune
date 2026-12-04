@@ -6,7 +6,7 @@ MODEL_PATH="/models/Qwen/${MODEL_NAME}"
 # ---------------------------------------------------------------------------
 # 实例 2：PixelPrune 版 vLLM（GPU 6,7），服务端口 8112
 # ---------------------------------------------------------------------------
-docker run --ipc=host \
+docker run --rm --ipc=host \
   --gpus '"device=6,7"' \
   -p 8112:8000 \
   -v /home/app.e0016372/wkspace/models:/models:ro \

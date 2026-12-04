@@ -1,0 +1,15 @@
+model_list:
+  - model_name: Qwen4-35B-A3B
+    litellm_params:
+      model: openai/Qwen4-35B-A3B
+      api_base: http://127.0.0.1:8111/v1
+      api_key: EMPTY
+
+  - model_name: MiniCPM-V-4.7-35B-A3B
+    litellm_params:
+      model: openai/MiniCPM-V-4.7-35B-A3B
+      api_base: http://127.0.0.1:8112/v1
+      api_key: EMPTY
+
+litellm_settings:
+  drop_params: false
